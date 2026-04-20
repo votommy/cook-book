@@ -16,8 +16,9 @@
 5. Unroll pastry onto baking tray
 6. lay down the provolone, steak, peppers, and onions into middle of pastry
 7. Fold over the 2 sides of the pastry, then flip over so the seam side is down
-8. Sprinkle oregano on top
-9. Bake for 25-27 minutes
+8. Brush with egg wash for golden finish
+9. Sprinkle oregano on top
+10. Bake for 25-27 minutes
 
 ## Brands
 - Puff pastry: [Jus-Rol](https://jusrol.com/product/puff-pastry/) (Walmart)
