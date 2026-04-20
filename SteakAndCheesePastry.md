@@ -5,6 +5,7 @@
 - Provolone cheese: 6 slices
 - Green bell pepper: 1/2
 - Yellow onion: 1/4
+- Egg: 1x (optional)
 - Oregano (optional)
 
 ## Steps
