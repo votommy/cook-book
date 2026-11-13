@@ -1,9 +1,9 @@
 # Honey Soy Beef on Rice
 ## Ingredients
 - Lean ground beef: 1lb
-- White rice (Medium grain)
+- White rice (Medium grain): 2 cups (uncooked)
 - Japanese BBQ Sauce (Sweet Honey)
-- Egg: 1x
+- Egg: 2x
 - Black pepper
 - Crushed red pepper
 
@@ -18,7 +18,7 @@
 5. Add black pepper and crushed red pepper
 6. Transfer the cooked beef to a separate container
 7. Wipe down the pan and fry the egg
-    - a. On high heat, once the first side is golden, flip it and cut the heat immediately. Let the other side sit on the residual heat. 
+    - a. On high heat, once the first side is golden, flip it and cut the heat immediately. Let the other side cook on the residual heat. 
 9. Plate with rice, then beef, then top with the egg
 
 ## Brands
