@@ -12,14 +12,14 @@
 2. In a hot non-stick pan, put in the ground beef
    - a. Press the beef into the pan and let it sear for a bit
    - b. Don't start mashing it until the surfaces develop some browning
-3. When the beef is 90% done, if there is too much fat, drain some of it
    - a. Leave some fat behind because it will mix with the sauce
-4. Splash in some Japanese BBQ Sauce
-5. Add black pepper and crushed red pepper
-6. Transfer the cooked beef to a separate container
-7. Wipe down the pan and fry the egg
+3. When the beef if 90% cooked, splash in some Japanese BBQ Sauce
+   - a. Do not drain the fat. The fat will mix with the sauce and absorb into the rice later
+4. Add black pepper and crushed red pepper
+5. Transfer the cooked beef to a separate container
+6. Wipe down the pan and fry the egg
     - a. On high heat, once the first side is golden, flip it and cut the heat immediately. Let the other side cook on the residual heat. 
-9. Plate with rice, then beef, then top with the egg
+7. Plate with rice, then beef, then top with the egg
 
 ## Brands
 - Japanese BBQ Sauce (Sweet Honey): [Bachan's](https://bachans.com/products/sweet-honey) (Walmart)
