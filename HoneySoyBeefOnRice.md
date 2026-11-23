@@ -1,8 +1,8 @@
 # Honey Soy Beef on Rice
 ## Ingredients
 - Lean ground beef (85%/15%): 1lb
-- White rice (Medium grain): 2 cups (uncooked)
-- Japanese BBQ Sauce (Sweet Honey): ~3.5oz
+- White rice: 2 cups (uncooked)
+- Japanese BBQ Sauce: ~3.5oz
 - Egg: 2x
 - Salt/Black pepper
 - Crushed red pepper
