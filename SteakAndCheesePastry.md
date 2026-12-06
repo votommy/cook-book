@@ -1,4 +1,5 @@
 # Steak & Cheese Puff Pastry
+
 ## Ingredients
 - Puff pastry
 - Steak fajitas: 9oz
@@ -8,7 +9,7 @@
 - Egg: 1x (optional)
 - Oregano (optional)
 
-## Steps
+## Instructions
 1. Cut bell pepper into thin strips
 2. Cut onion into thin strips
 3. Dice steak into 1cm cubes
