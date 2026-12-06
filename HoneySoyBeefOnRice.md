@@ -1,9 +1,17 @@
 # Honey Soy Beef on Rice
+
+## Nutritional Facts
+- Number of servings: 3
+- Calories: 920
+- Carbs: 361g
+- Fat: 86g
+- Protein: 136g
+
 ## Ingredients
-- Lean ground beef (85%/15%): 1lb
-- White rice: 2 cups (uncooked)
-- Japanese BBQ Sauce: ~3.5oz
-- Egg: 2x
+- 85% lean ground beef: 1lb
+- White rice: 2 cups dry
+- Japanese BBQ Sauce: 3.5 fl oz
+- Egg: 3x
 - Salt/Black pepper
 - Crushed red pepper
 
