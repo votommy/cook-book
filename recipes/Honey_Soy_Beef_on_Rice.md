@@ -1,6 +1,6 @@
 # Honey Soy Beef on Rice
 
-<img src="./assets/Honey_Soy_Beef_on_Rice_1.jpg" alt="Photo of Honey Soy Beef on Rice" height="600">
+<img src="../assets/Honey_Soy_Beef_on_Rice_1.jpg" alt="Photo of Honey Soy Beef on Rice" height="600">
 
 ## Nutritional Facts
 

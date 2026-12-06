@@ -1,6 +1,6 @@
 # Chicken Caprese
 
-<img src="./assets/Chicken_Caprese_1.jpg" alt="Photo of Chicken Caprese" height="600">
+<img src="../assets/Chicken_Caprese_1.jpg" alt="Photo of Chicken Caprese" height="600">
 
 ## Ingredients
 
