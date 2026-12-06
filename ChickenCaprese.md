@@ -32,4 +32,4 @@
 10. Spoon over a line of basil pesto on top of the whole thing
 
 ## Brands
-- Basil Pesto: [Barilla]([https://bachans.com/products/sweet-honey](https://www.barilla.com/en-us/products/pesto/pesto-pasta-sauce/rustic-basil-pesto)) (Walmart)
+- Basil Pesto: [Barilla](https://www.barilla.com/en-us/products/pesto/pesto-pasta-sauce/rustic-basil-pesto) (Walmart)
