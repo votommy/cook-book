@@ -12,7 +12,7 @@
 ## Ingredients
 - 85% lean ground beef: 1lb
 - White rice: 2 cups dry
-- Japanese BBQ Sauce: 3.5 fl oz
+- Japanese BBQ Sauce: 7 tbsp
 - Egg: 3x
 - Salt/Black pepper
 - Crushed red pepper
