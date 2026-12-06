@@ -1,5 +1,7 @@
 # Honey Soy Beef on Rice
 
+<img src="./assets/HoneySoyBeefOnRice_1.jpg" alt="Photo of Honey Soy Beef on Rice" height="600">
+
 ## Nutritional Facts
 - Number of servings: 3
 - Calories: 920
