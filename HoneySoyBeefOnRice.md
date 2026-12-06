@@ -15,7 +15,7 @@
 - Salt/Black pepper
 - Crushed red pepper
 
-## Steps
+## Instructions
 1. Cook rice in a rice-cooker (1:1) ratio
 2. In a hot unoiled non-stick pan, put in the ground beef.
    - a. Press the beef into the pan and let it sear for a bit
