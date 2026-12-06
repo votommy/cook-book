@@ -27,8 +27,8 @@
 6. Cut tomato into thin slices, and then halve each slice into semi-circles
 7. To plate, drizzle over the balsamic glaze
     - a. I like to use a store-bought, but you can reduce your own balsamic vinegar
-8. Lay the chicken breast down first
-9. Then layer slices of tomato and mozzerella as shown in the photo
+8. Lay the chicken breast onto the center of the glaze
+9. Then layer slices of tomato and fresh mozzerella as shown in the photo
 10. Spoon over a line of basil pesto on top of the whole thing
 
 ## Brands
