@@ -32,4 +32,4 @@
 
 ## Brands
 - Japanese BBQ Sauce (Sweet Honey): [Bachan's](https://bachans.com/products/sweet-honey) (Walmart)
-- White Rice (Medium grain): [Nishiki](https://www.jfc.com/product/item/06630) (Walmart)
+- White Rice (Medium grain): [Nishiki](https://www.jfc.com/product/item/06630) (Amazon)
