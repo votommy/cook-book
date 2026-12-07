@@ -9,7 +9,7 @@
 - Tomato
 - Basil pesto
 - Balsamic glaze (optional)
-- Olive oil: 2-4 tbsp
+- Olive oil
 - Seasonings
   - Chili powder: 1/2 tbsp
   - Garlic powder: 1 tsp
@@ -23,13 +23,13 @@
 2. Rub the seasonings onto the chicken breasts
    - a. Make sure both sides are covered
    - b. I like to wear a rubber glove for this step
-3. Heat a pan on medium heat
-4. Add a couple tbsp of olive oil to the pan
+3. Start a pan on medium heat
+4. Add some olive oil to the pan
 5. Lay down the chicken breast and cook for 7-8 minutes on each side
-6. Cut tomato into thin slices, and then halve each slice into semi-circles
-7. To plate, drizzle over the balsamic glaze
+6. Cut tomato into quarter-inch slices, and then halve each slice into semi-circles
+7. To plate, drizzle on the balsamic glaze
    - a. I like to use a store-bought, but you can reduce your own balsamic vinegar
-8. Lay the chicken breast onto the center of the glaze
+8. Lay the cooked chicken breast onto the center of the glaze
 9. Then layer slices of tomato and fresh mozzerella as shown in the photo
 10. Spoon over a line of basil pesto on top of the whole thing
 
