@@ -2,7 +2,7 @@
 
 All listed recipes are developed by me.
 
-The goal is always easy and quick. I try to use store-bought ingredients that require the fewest preparation-time.
+The goal is always easy and quick. I try to use store-bought ingredients that require the least preparation-time.
 
 ## Recipes
 1. [Chicken Caprese](./recipes/Chicken_Caprese.md)
