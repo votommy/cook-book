@@ -5,10 +5,10 @@
 ## Nutritional Facts
 
 - Number of servings: 3
-- Calories: 920
-- Carbs: 361g
-- Fat: 86g
-- Protein: 136g
+- Calories: 893
+- Carbs: 114g
+- Fat: 29g
+- Protein: 45g
 
 ## Ingredients
 
